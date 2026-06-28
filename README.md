@@ -1,2 +1,3 @@
-# -Almacenamiento-y-conservaci-n-de-datos-de-usuario-
-Conocer cada concepto del tema
+# Almacenamiento y Conservación de Datos de Usuarios en JavaScript
+
+Repositorio con la investigación en PDF.
